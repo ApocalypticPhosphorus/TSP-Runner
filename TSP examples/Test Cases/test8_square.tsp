@@ -1,0 +1,14 @@
+NAME : test8_square
+COMMENT : 8 points - corners and midpoints of a square
+TYPE : TSP
+DIMENSION : 8
+EDGE_WEIGHT_TYPE : EUC_2D
+NODE_COORD_SECTION
+1 0.0 0.0
+2 50.0 0.0
+3 100.0 0.0
+4 100.0 50.0
+5 100.0 100.0
+6 50.0 100.0
+7 0.0 100.0
+8 0.0 50.0

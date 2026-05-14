@@ -1,0 +1,12 @@
+NAME : test6_random
+COMMENT : 6 points with no obvious pattern
+TYPE : TSP
+DIMENSION : 6
+EDGE_WEIGHT_TYPE : EUC_2D
+NODE_COORD_SECTION
+1 23.0 47.0
+2 85.0 12.0
+3 61.0 93.0
+4 7.0 68.0
+5 44.0 31.0
+6 99.0 76.0

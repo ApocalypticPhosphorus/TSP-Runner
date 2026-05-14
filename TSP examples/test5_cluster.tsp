@@ -1,0 +1,11 @@
+NAME : test5_cluster
+COMMENT : 5 points with two clusters far apart
+TYPE : TSP
+DIMENSION : 5
+EDGE_WEIGHT_TYPE : EUC_2D
+NODE_COORD_SECTION
+1 0.0 0.0
+2 10.0 5.0
+3 5.0 10.0
+4 500.0 500.0
+5 510.0 505.0

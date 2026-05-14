@@ -1,0 +1,13 @@
+NAME : test7_cross
+COMMENT : 7 points in a cross/plus shape
+TYPE : TSP
+DIMENSION : 7
+EDGE_WEIGHT_TYPE : EUC_2D
+NODE_COORD_SECTION
+1 50.0 50.0
+2 50.0 0.0
+3 50.0 100.0
+4 0.0 50.0
+5 100.0 50.0
+6 25.0 50.0
+7 75.0 50.0
